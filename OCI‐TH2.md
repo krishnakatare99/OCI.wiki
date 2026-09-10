@@ -1,0 +1,3 @@
+# What is Tenancy ?
+
+An Oracle Cloud Tenancy is a secure and isolated partition within Oracle Cloud Infrastructure (OCI) that allows organizations to create, organize, and manage their cloud resources. These resources can include compute instances, storage, networks, databases, analytics, and more. A tenancy is typically associated with a single organization or company and serves as the foundational structure for managing cloud services.
