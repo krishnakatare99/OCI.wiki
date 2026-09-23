@@ -1,4 +1,4 @@
-# How to create a policy in OCI
+__# How to create a policy in OCI
 
 ## Click on the Burger menu/Nevegation menu
 <img width="1532" height="804" alt="compartment 1" src="https://github.com/user-attachments/assets/37f23300-2d3d-41d1-bf60-1775d619cf0a" />
