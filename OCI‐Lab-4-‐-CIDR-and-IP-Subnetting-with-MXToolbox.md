@@ -33,3 +33,18 @@ By understanding CIDR and subnetting, network administrators can optimize IP all
 
 
 ##  IP Subnetting with MXToolbox
+1. Open MXToolbox
+
+<img width="1524" height="739" alt="image" src="https://github.com/user-attachments/assets/30616ac6-022a-4e11-a215-bd5e4538175a" />
+
+
+2. Choose and enter an RFC 1918 any Private IP example- 10.0.0.0
+
+<img width="1530" height="652" alt="image" src="https://github.com/user-attachments/assets/ab96b4d3-8581-4587-9605-d249e9215027" />
+
+
+3. Click on dropdown to select the no of IPs that you need like for ex I choose 64 IPS
+
+<img width="1531" height="862" alt="image" src="https://github.com/user-attachments/assets/03fdb2a3-eaf8-4472-bd6a-77695e18963e" />
+
+
