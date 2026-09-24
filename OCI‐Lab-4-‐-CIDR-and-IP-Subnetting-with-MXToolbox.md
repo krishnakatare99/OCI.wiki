@@ -30,3 +30,6 @@ Subnetting improves network management, security, and performance by organizing 
 * MXToolbox assists by validating IP addresses, subnets, DNS, and MX records, making it easier to troubleshoot network issues related to specific CIDR blocks.
 
 By understanding CIDR and subnetting, network administrators can optimize IP allocation, improve network organization, and ensure seamless communication across subnets.
+
+
+##  IP Subnetting with MXToolbox
