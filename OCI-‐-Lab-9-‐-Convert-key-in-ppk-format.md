@@ -30,4 +30,8 @@ Step 6 - In the action panel, click on Save private key
 <img width="567" height="199" alt="image" src="https://github.com/user-attachments/assets/ec76a2e7-89e4-40bb-a9c2-9928fcfaab88" />
 
 
+Step 7 - A Warning pop-up will appear click Yes
+<img width="285" height="159" alt="image" src="https://github.com/user-attachments/assets/985926ba-1786-4dc9-9958-6de9df823548" />
 
+Step 8 - To save enter file name without extension and click Save
+<img width="1526" height="186" alt="image" src="https://github.com/user-attachments/assets/3a5e5139-8a1e-401e-ab07-717b1681ea4f" />
