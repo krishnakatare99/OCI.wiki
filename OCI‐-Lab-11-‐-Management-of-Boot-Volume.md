@@ -16,3 +16,11 @@ When you create an OCI Compute instance, OCI normally creates and attaches a boo
 
 * Proper boot volume management helps ensure system availability, data protection, performance, and easy recovery of OCI Compute instances.
 
+# Linux File System
+
+In Linux file system, all the directories and files are under the /Root and there is no hierarchy.
+
+**1. /(root)** -
+
+The / (root) directory is the top-level directory in the Linux file system. All other directories and files are organized under /.
+Think of / as the main folder or starting point of the entire Linux system.
