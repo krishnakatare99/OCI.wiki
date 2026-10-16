@@ -1,7 +1,8 @@
 # CIDR and IP Subnetting with MXToolbox
 CIDR (Classless Inter-Domain Routing) and IP subnetting are methods for efficiently organizing and managing IP addresses, and MXToolbox can help analyze and validate these networks.
 
-### What is CIDR?
+**What is CIDR?**
+
 CIDR stands for Classless Inter-Domain Routing. It is a method for allocating IP addresses and IP routing that replaces the older system based on fixed classes (A, B, C). CIDR uses the format IP_address/prefix_length, for example, 192.168.1.0/24. Here:
 
 * 192.168.1.0 is the network address
