@@ -1,6 +1,6 @@
 # Calculating IP and Subnets Manually 
 
-### Calculating IP-
+**Calculating IP-**
 
 Every server needs an IP address to communicate with another server.
 IP address is needed in both the conditions whether the communication is internal or public level
@@ -30,7 +30,8 @@ Each octet = 8 bits, so the complete IPv4 address = 32 bits.
 
 
 # Calculating Subnets Manually 
-### Subnet Masking -
+**Subnet Masking -**
+
 Freezing the subnet from left to right.
 
 for example
