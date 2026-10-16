@@ -2,7 +2,8 @@
 
 In OCI, a compartment is a logical container used to organize and manage cloud resources, enabling structured access control and resource isolation for security and administration purposes.
 
-## Definition and Purpose
+**Definition and Purpose**
+
 A compartment in OCI acts as a logical grouping for cloud resources such as compute instances, databases, storage buckets, and networking components. Compartments are not physical locations or separate accounts; they are a way to segment resources within a single OCI tenancy. By organizing resources into compartments, users can manage access permissions, billing, and security more efficiently.
 
 ## Key Features of Compartments
