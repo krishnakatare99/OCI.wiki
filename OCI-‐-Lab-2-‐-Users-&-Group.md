@@ -1,13 +1,15 @@
 # What is Users and Group in OCI
 In Oracle Cloud Infrastructure (OCI), users and groups are fundamental components of identity and access management (IAM). They help organize who can access cloud resources and what actions they can perform.
 
-### Users
+**Users**
+
 A user represents an individual or an application that needs access to OCI resources.
 Each user has a unique name, email, and authentication credentials (OCID, password, API keys, or federated login).
 Users are managed within a compartment or tenancy, depending on the scope of resources they can access.
 Users do not have permissions on their own; they gain access through policies.
 
-### Groups
+**Groups**
+
 A group is a collection of users.
 Groups simplify management by allowing you to assign access and permissions collectively rather than to individual users.
 A user can be a member of multiple groups.
