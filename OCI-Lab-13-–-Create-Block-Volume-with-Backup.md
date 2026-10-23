@@ -93,3 +93,23 @@ you can see not mounted yet.
 # Mounting Block Volume
 
 Step 1.  Format the disk with fdisk /dev/sdb command, and type m for help.
+
+<img width="772" height="225" alt="image" src="https://github.com/user-attachments/assets/03e96dd8-1ae1-4bba-9993-a05d06ec0091" />
+
+<img width="744" height="848" alt="image" src="https://github.com/user-attachments/assets/83c34315-b8d2-4b04-915c-350ebbb8274f" />
+ 
+
+Step 2. Select n option for create partition
+
+<img width="662" height="801" alt="image" src="https://github.com/user-attachments/assets/2174b4d5-5cd3-4988-86ae-5ffbc2e0e970" />
+
+Step 3. Select partition type 1. Primary 2. Extended
+        For first time attaching volume so always choose primary
+        Then select partition number - always choose default partition when working with Linux, its a rule
+
+<img width="569" height="163" alt="image" src="https://github.com/user-attachments/assets/c1c3edeb-59f6-4c3f-b9d4-c25847b180e2" />
+
+
+
+        
+
