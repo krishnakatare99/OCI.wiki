@@ -85,13 +85,31 @@ Run command -  vgdisplay vg_u01
 <img width="716" height="484" alt="image" src="https://github.com/user-attachments/assets/a495dbec-c6f9-4d96-a248-2003907046b8" />
 Result shows - Still logical volume size is not increased still shows 10 gb free space not utilized fully.
 
-Step 14 - Extend the Logical Volume size
-Run Command - lvextend -l +100%FREE /dev/mapper/vg_u01-lv_u01
+**Step 14 - Extend the Logical Volume size**
+**Run Command - lvextend -l +100%FREE /dev/mapper/vg_u01-lv_u01**
 
 <img width="1270" height="97" alt="image" src="https://github.com/user-attachments/assets/af3de017-081e-4906-94ad-f8999f125492" />
 
+**Step 15 - To Cheak file system run command df -h**
 
+<img width="909" height="308" alt="image" src="https://github.com/user-attachments/assets/217e1c30-93a2-4ffe-97ec-0772afe1cdfa" />
+ 
+**Here above image shows that still directory shows 50gb there is no increase in size but linux system run on file system so we have to resize file system**
 
+**Step 16 - Resize the Filesystem**
+
+**Run command - resize2fs /dev/mapper/vg_u01-lv_u01**
+
+<img width="1019" height="148" alt="image" src="https://github.com/user-attachments/assets/0645a0f6-c28a-4b9e-a3b7-7041384d2149" />
+
+**Run command - df -h to check increased file system size**
+
+<img width="853" height="312" alt="image" src="https://github.com/user-attachments/assets/42cfa74b-aa67-4922-8e07-247339cd66ae" />
+ **Now result shows 60gb in size**
+
+Step 17 - To check final size of the block volume by using lsblk
+
+<img width="628" height="261" alt="image" src="https://github.com/user-attachments/assets/2a3b62bf-90a7-4227-8536-ec7ec020af0c" />
 
 
 
