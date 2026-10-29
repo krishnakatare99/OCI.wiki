@@ -107,7 +107,7 @@ Result shows - Still logical volume size is not increased still shows 10 gb free
 <img width="853" height="312" alt="image" src="https://github.com/user-attachments/assets/42cfa74b-aa67-4922-8e07-247339cd66ae" />
  **Now result shows 60gb in size**
 
-Step 18 - To check final size of the block volume by using lsblk
+**Step 18 - To check final size of the block volume by using lsblk**
 
 <img width="628" height="261" alt="image" src="https://github.com/user-attachments/assets/2a3b62bf-90a7-4227-8536-ec7ec020af0c" />
 
