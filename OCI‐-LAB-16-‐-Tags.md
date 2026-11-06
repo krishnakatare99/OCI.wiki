@@ -102,10 +102,41 @@ option B:  A List of Values (Preferred)
 
 **Step 8 - Apply Tags to services**
 
+**Option A - Static value**
+
+In this we will assign tags to instance
+
+Step 1 - Go to required instance 
+        Click on tags
+        Click on ADD option
+
+<img width="1524" height="808" alt="image" src="https://github.com/user-attachments/assets/cb39db70-3f34-4a79-9f8f-758d0f4eaa0e" />
 
 
+Step 2 - Select created tags from drop down, here we are selecting static tag from list
+         Fill up key, here we will create tag for owner so will choose owner name as Krishna.
+         Fill value as testing and click on add tags.
+
+<img width="1217" height="809" alt="image" src="https://github.com/user-attachments/assets/1ce4d4ec-a100-4da2-8128-01fc532475f0" />
+
+Step 3 - Check the result
+<img width="1528" height="853" alt="image" src="https://github.com/user-attachments/assets/fe81d9b4-223b-481b-86d3-2d33446e4ecb" />
 
 
+Option B - A list of values
 
+Step 1 - Go to required instance 
+        Click on tags
+        Click on ADD option
 
+<img width="1535" height="885" alt="image" src="https://github.com/user-attachments/assets/a8bcc9e6-a78e-4c8d-be07-6711944bc456" />
+
+Step 2 - Select created tags from drop down, here we are selecting list of values tag from list
+         Fill up key, here we will create tag for environment so fill environment as a key.
+         Fill value as test and click on add tags.
+
+<img width="1236" height="806" alt="image" src="https://github.com/user-attachments/assets/286f7f73-0b25-4c9e-b68f-adb1aecd04b2" />
+
+Step 3 - Check the result
+<img width="1522" height="705" alt="image" src="https://github.com/user-attachments/assets/14573e66-2c33-401a-8748-9fe84b5f4b64" />
 
