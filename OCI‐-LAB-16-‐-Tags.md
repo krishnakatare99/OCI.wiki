@@ -81,6 +81,28 @@ Enter the required Tag key and its Description then Enable Cost-tracking
 <img width="1534" height="419" alt="image" src="https://github.com/user-attachments/assets/65b1e135-3b3a-4867-a075-5a0bf6579cb2" />
 
 
+**Step 7: Select the Tag Value Type**
+
+A) Staic Value
+
+B) A List of Values (Prefered)
+
+
+**Option A: Static Value**
+
+
+<img width="1527" height="867" alt="image" src="https://github.com/user-attachments/assets/1c3fc349-98a5-4963-9a2b-bcc866dd38a4" />
+
+
+option B:  A List of Values (Preferred)
+
+ 
+<img width="1527" height="863" alt="image" src="https://github.com/user-attachments/assets/1ec9e5b7-38c8-4ef4-9505-a32ef48b79d3" />
+
+
+**Step 8 - Apply Tags to services**
+
+
 
 
 
