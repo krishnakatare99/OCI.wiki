@@ -32,7 +32,12 @@ Instance 1 - run  ping 10.0.0.121(private ip of bastion2-server)
 
 Instance 2 - run ping 10.0.0.164(private ip of bastion-server)
 
-Result -
+Wait a little, then press Ctrl+C.
+
+Result - The summary shows 0 received, 100% packet loss: no 
+connectivity
+
+<img width="1337" height="419" alt="image" src="https://github.com/user-attachments/assets/6c1a0010-96d9-4e7c-9d6d-427b47cd7ab9" />
 
 
 
