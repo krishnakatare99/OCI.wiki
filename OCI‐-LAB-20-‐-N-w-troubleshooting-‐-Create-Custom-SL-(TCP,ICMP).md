@@ -66,7 +66,7 @@ Add Ingress Rule to permit remote SSH access and incoming ICMP traffic from our 
 
 <img width="1527" height="855" alt="image" src="https://github.com/user-attachments/assets/1fba322e-ff4e-473c-b3d0-29c0ea6c1b8d" />
 
-Add another Ingress Rule for ICMP traffic using the following configuration:
+Add 2nd Ingress Rule for ICMP traffic using the following configuration:
 
 **Source Type:** CIDR
 
@@ -75,16 +75,40 @@ Add another Ingress Rule for ICMP traffic using the following configuration:
 **IP Protocol:** ICMP
 
 **Description:** Allow ICMP Ingress from Instance Public IP
+<img width="1516" height="856" alt="image" src="https://github.com/user-attachments/assets/de45c12c-f926-4f83-9034-f35e6350ab52" />
 
 
-Add another Ingress Rule for TCP traffic using the following configuration:
+Add 3rd Ingress Rule for TCP traffic using the following configuration:
 
-Source Type: CIDR
-Source CIDR: Your Instance public subnet with /24
-IP Protocol: TCP
-Description: Allow SSH Access TCP Ingress from My Instance Public IP
+**Source Type**: CIDR
+
+**Source CIDR:** Your Instance public subnet with /24
+
+**IP Protocol:** TCP
+
+**Description:** Allow SSH Access TCP Ingress from My Instance Public IP
 
 Save the rules after entering the required details.
 
 <img width="1517" height="879" alt="image" src="https://github.com/user-attachments/assets/494ce097-16dd-45fb-95cf-8819a518ccdf" />
+
+
+### Step 5 - Create an Egress Rule
+
+In this we will add an Egress Rule to permit outgoing traffic.
+
+Configure the rule with the following details:
+
+**Destination Type:** CIDR
+
+**Destination CIDR:** 0.0.0.0/0`
+
+**IP Protocol:** All Protocols
+
+**Description:** Allow all type of outgoing connection
+
+Click Add Egress Rules to save the configuration
+
+<img width="1522" height="864" alt="image" src="https://github.com/user-attachments/assets/7620d601-15b0-4f32-bdcf-44fe54acd7e3" />
+
 
