@@ -125,4 +125,45 @@ The available storage tiers include:
 Auto-Tiering automatically moves eligible objects that are infrequently accessed from the Standard storage tier to a less expensive storage tier.
 
 Here we choose Enabled
+
 <img width="1205" height="112" alt="image" src="https://github.com/user-attachments/assets/08dcb86f-43ee-439a-bf58-6dd0cdfc8de6" />
+
+**Step 7. Enable Object Versioning**
+
+Enable Object Versioning to keep different versions of an object whenever it is uploaded, overwritten, or deleted.
+
+<img width="1502" height="107" alt="image" src="https://github.com/user-attachments/assets/f7beaae4-26b3-4e63-b5a3-a7371302c6b4" />
+
+**Step 8. Enable Object Events**
+
+Enable Emit Object Events to trigger automatic actions whenever an object's state changes using the Events Service.
+
+As of now, we will Disable this option.
+
+<img width="900" height="104" alt="image" src="https://github.com/user-attachments/assets/362f250f-ab86-42ba-ad0d-2262c0655a68" />
+
+**Step 9: Configure Uncommitted Multipart Upload Cleanup**
+
+Enable Uncommitted Multipart Uploads Cleanup to configure automatic cleanup of incomplete multipart uploads.
+
+Multipart uploads divide large files into smaller parts during the upload process. If an upload is not completed, the cleanup configuration can remove uncommitted uploads older than seven days.
+
+<img width="981" height="115" alt="image" src="https://github.com/user-attachments/assets/9b847e48-f734-4534-b7d1-82dcd74dcf7b" />
+
+**Step 10. Select Encryption**
+
+<img width="1014" height="146" alt="image" src="https://github.com/user-attachments/assets/7e87035a-b809-42ca-bada-c5253918f806" />
+
+**Step 11: Click on create the Bucket**
+
+After reviewing all the selected settings, click Create Bucket at the bottom of the page.
+
+<img width="584" height="93" alt="image" src="https://github.com/user-attachments/assets/a4f94f0f-e698-45a1-bc74-2dc65fb34d17" />
+
+**Step 12. Check created bucket**
+
+You can see newly created bucket (sample-bucket) in Buckets list.
+
+<img width="1536" height="523" alt="image" src="https://github.com/user-attachments/assets/a101853e-f239-4a5b-9b1a-c68e1f7e882d" />
+
+
