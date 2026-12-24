@@ -317,3 +317,35 @@ Step 1: Execute upload command
 
 Run command - oci os object put -bn sample-bucket --file scripts24112026.tar
 
+<img width="723" height="244" alt="image" src="https://github.com/user-attachments/assets/c9c5fc54-5335-464e-9c08-7373ba653d15" />
+
+The upload operation completes successfully.
+
+
+## Verify Object in OCI Console
+
+Check Object in OCI Console
+
+Step 1: Navigate to Object Storage
+
+Navigate to:
+
+Storage → Object Storage & Archive Storage → Buckets
+
+<img width="1527" height="454" alt="image" src="https://github.com/user-attachments/assets/e78dbf39-ad31-455f-8add-e549ca181f64" />
+
+
+Step 2: Open the bucket
+
+Open created sample-bucket
+
+<img width="1527" height="442" alt="image" src="https://github.com/user-attachments/assets/04431fe9-58c2-4d90-85ee-310d86b48f3d" />
+
+
+Step 3: Verify uploaded object
+
+Navigate to Objects - Open the Objects tab - You can see uploaded object - scripts24112026.tar
+
+
+<img width="1535" height="769" alt="image" src="https://github.com/user-attachments/assets/efa56a85-d75c-4c1a-aa68-e597058d5277" />
+
